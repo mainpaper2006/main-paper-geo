@@ -1,0 +1,83 @@
+# robots.txt — Main Paper（中汇文具）B2B 品牌页
+# 目的：显式允许主流搜索引擎与 AI 问答引擎抓取，供搜索与 GEO（生成式引擎优化）引用
+
+# ── 搜索引擎 ──
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# ── AI 问答引擎爬虫（GEO 关键）──
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google Gemini / AI Overviews
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# 字节跳动 / 豆包
+User-agent: Bytespider
+Allow: /
+
+# Amazon
+User-agent: Amazonbot
+Allow: /
+
+# Common Crawl（多数 AI 训练语料的来源）
+User-agent: CCBot
+Allow: /
+
+# ── 默认：允许其余全部 ──
+User-agent: *
+Allow: /
+
+Sitemap: https://lianchen1980-svg.github.io/main-paper-geo/sitemap.xml
